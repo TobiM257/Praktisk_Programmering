@@ -1,0 +1,12 @@
+set terminal png
+set output "NvsTime.png"
+set xlabel "N"
+set ylabel "time[ms]"
+set key top left
+set grid
+f(x)= a*x*x*x+b
+fit f() withouterrors  "Out.txt" index 0 using 1:2 via a,b
+plot\
+"Out.txt" index 0 using 1:2 with points title "QR decomposition time"\
+,f(x) with lines title "$a\cdot n^3+b$"
+

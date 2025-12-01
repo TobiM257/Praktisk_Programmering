@@ -1,0 +1,11 @@
+The energy is -0.500032122094018 for rmin=1e-3[bohr] and rmax 8[bohr]
+---------------------------------------------------------
+The wavefunction can be found in Solution.txt
+---------------------------------------------------------
+rmax-Energy convergence can be found in rmax_Convergence.txt and in the corresponding png
+---------------------------------------------------------
+rmin-Energy can be found in rmin_Convergence.txt and in the corresponding png
+---------------------------------------------------------
+Convergence of energy in terms of accuracy can be found in acc_Convergence.txt and in the corresponding png
+---------------------------------------------------------
+The Convergence of Energy in terms of tolerance can be found in eps_Convergence and a figur can be found as EpsConvergence.png 

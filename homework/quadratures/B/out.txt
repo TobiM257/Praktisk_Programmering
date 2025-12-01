@@ -1,0 +1,2 @@
+The first integration gives 8572 1.99996150007805; Variable transformation 16 1.99999201046432
+The fourth integration gives 8604 -3.99991705899915; Variable transformation 96 -3.99987385646141

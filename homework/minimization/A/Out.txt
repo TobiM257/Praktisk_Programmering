@@ -1,0 +1,9 @@
+Testing our minimization code
+Testing for the Rosenbrock's valley function
+The minimal for the function is given at (x,y)=(0.999995513391739,0.999991017863328)
+The value of the function at this point is f(x,y)=2.01376465508532E-11
+The steeps taken is 35 to find the minimal
+Testing for the Himmelblau's function 
+The minimal for the function is given at (x,y)=(2.99999997748701,1.99999999870859)
+The value of the function at this point is f(x,y)=1.9362707242224E-14
+The steeps taken is 12 to find the minimal

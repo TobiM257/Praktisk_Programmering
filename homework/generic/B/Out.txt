@@ -1,0 +1,30 @@
+1.000000e+000
+
+2.000000e+000
+
+3.000000e+000
+
+4.000000e+000
+
+5.000000e+000
+
+6.000000e+000
+
+7.000000e+000
+
+We are now trying to remove an element from the list
+The size before removing one element is : 7
+i=3 has been chosen to be removed
+1.000000e+000
+
+2.000000e+000
+
+3.000000e+000
+
+5.000000e+000
+
+6.000000e+000
+
+7.000000e+000
+
+The size is now: 6

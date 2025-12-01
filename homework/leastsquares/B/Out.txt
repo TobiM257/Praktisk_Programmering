@@ -1,0 +1,6 @@
+----------------The covariance----------------
+
+   0.00101  -0.000106 
+ -0.000106    1.8e-05 
+The half life esimated from fit is 4.04828189712487 +/-0.0171926777257639
+The modern value is 3.6 days, which does not lie within the uncertainties of the fit

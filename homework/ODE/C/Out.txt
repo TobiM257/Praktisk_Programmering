@@ -1,0 +1,2 @@
+
+The solution on the three bodies problem can be seeing in figur TBP.png 

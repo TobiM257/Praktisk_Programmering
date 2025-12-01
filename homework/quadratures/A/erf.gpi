@@ -1,0 +1,9 @@
+set terminal png
+set output "Erf.png"
+set xlabel "z"
+set ylabel "erf(z)"
+set key bottom right
+set grid
+plot\
+"out.txt" index 1 using 1:2 with point pointtype 1 title "Erf(z) numerical"\
+,"out.txt" index 1 using 1:3 with line title "Erf(z) approximation"\

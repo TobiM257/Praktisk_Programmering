@@ -1,0 +1,26 @@
+\documentclass[twocolumn,a4paper]{article}
+\usepackage{graphicx}
+\usepackage{float}
+\begin{document}
+\title{Expontial function}
+\author{Tobias Møller}
+\date{}
+\maketitle
+\section{Introduction}
+The exponential function is denoted by $f(x)=\exp(x)$. It can be defined in many ways and is useful in many branches of science.
+\section{Numerical application}
+The "Quick and Dirty" implenmentation goes as
+\begin{equation}
+\exp(x)=\sum_{j=0}^{\infty}\frac{x^j}{j!}\simeq 1+x+\frac{x^2}{2}+\cdots.
+\end{equation}
+Up to the 10th order will be used in our numerical application. If $x$ takes a negative value, the function will be called as $\exp(x)^{-1}$. Also if x is larger than 1/8, the function is called as $(\exp(x/2))^2$.This is done to get the required precision.
+The precision is our case in 1/8, but can be chosen to be smaller. The numerical implenmentation is shown in figure \ref{Fig: exp}
+\begin{figure}[H]
+\includegraphics{exp.pdf}
+\caption{Validation of the numerical implenmentation of $\exp(x)$}
+\label{Fig: exp}
+\end{figure}
+
+
+
+\end{document}

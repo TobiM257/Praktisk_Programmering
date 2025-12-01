@@ -1,0 +1,12 @@
+set terminal png
+set output "Bessel_functions.png"
+set xlabel "x"
+set ylabel "y"
+set key below
+set grid
+plot\
+"Bessel0.txt" index 0 using 1:2 with line linetype 1 color black title "J$_0$(x)"\
+,"Bessel1.txt" index 0 using 1:2 with line linetype 1 color red title "J$_1$(x)"\
+,"Bessel2.txt" index 0 using 1:2 with line linetype 1 color yellow title "J$_2$(x) "\
+,"Bessel3.txt" index 0 using 1:2 with line linetype 1 color green title "J$_3$(x)"\
+,"Bessel4.txt" index 0 using 1:2 with line linetype 1 color blue title "J$_4$(x)"\

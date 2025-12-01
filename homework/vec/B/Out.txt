@@ -1,0 +1,8 @@
+Print our 3 vectors
+i=0 0 0
+j=1 2 3
+k=2 4 8
+Dotproduct between j and k =34
+crossproduct between j and j=0 0 0
+crossproduct between j and k=4 -2 0
+The length of j=3.74165738677394

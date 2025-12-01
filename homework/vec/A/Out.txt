@@ -1,0 +1,13 @@
+Print our 3 vectors
+i=0 0 0
+j=1 2 3
+k=2 4 8
+j+k=3 6 11
+j*j=2 4 6
+5*j=5 10 15
+dot(j,k) =34
+cross(j,j)=0 0 0
+cross(j,k)=4 -2 0
+norm(j)=3.74165738677394
+approx of j and i = False
+approx of j and j = True

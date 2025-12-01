@@ -1,0 +1,22 @@
+\
+set terminal png 
+\
+set output "Gamma_Lngamma.png"
+\
+set xlabel "x" 
+\
+set ylabel "y" 
+\
+set title "gamma- and ingamma function" 
+\
+set key left top 
+\
+plot [0:5] [-2:10] "gamma.data.txt" index 0 using 1:2 with lines title "gamma function",\ 
+\
+"gamma.data.txt" using 1:3 with lines title "ingamma function",\ 
+\
+"gamma.tab.txt" using 1:2 with points title "gamma tabulated values", \ 
+\
+"gamma.tab.txt" using 1:3 with points pointtype 3 title "Ingamma tabulated values" 
+\
+

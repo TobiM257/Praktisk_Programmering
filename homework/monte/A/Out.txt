@@ -1,0 +1,5 @@
+Testing the new integrator routine by using Monte Carlo
+The integral of xy from (0,0) to (2,2) is 3.9891753012713; The error is giving as 0.0157029351700934
+The result is 4
+The integral of 1.0/(1-Cos(x[0])*Cos(x[1])*Cos(x[2]) from (0,0,0) to (Pi,Pi,Pi) is 1.38849045367453; The error is giving as 0.00437156591157452
+The result is 1.39320

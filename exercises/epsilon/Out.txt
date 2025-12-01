@@ -1,0 +1,13 @@
+My max int (from while loop) is 2147483647
+My max int (from int.MaxValue) is 2147483647
+My lowest int (from while loop) is -2147483648
+My lowest int (from int.MinValue) is -2147483648
+My value of epilson (from double) is 2.22044604925031E-16
+My value of epilson (from float) is 1.192093E-07
+sumA-1 = 0.000000e+000 should be 1.110223e-010
+sumB-1 = 1.110223e-010 should be 1.110223e-010
+The reason that sumB gives a number is that c# does not disregards tiny+tiny 
+If one add 1+tiny+tiny+tiny. It will compare 1+tiny and see that tiny does not change the value and disregards it
+Using an approx to see if 2 numbers are the same 
+1,1: True
+1,2: False

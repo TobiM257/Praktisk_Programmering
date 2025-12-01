@@ -1,0 +1,8 @@
+-------------------------------------------------------------------- 
+Testing the root finding implementation 
+Finding the root for f(x)=x*x 
+      0.05 
+The root is at 0.05
+ --------------------------------------------------------------------
+Finding the extremum of the Rosenbrock's valley function 
+The extremum of the Rosenbrock's valley function is given as (x,y)=         1          1 

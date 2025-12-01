@@ -1,0 +1,10 @@
+set terminal png
+set output "Fit.png"
+set xlabel "time[days]"
+set ylabel "Activity[relative units]"
+set key top right
+set grid
+plot\
+"Out.txt" with yerrorbar index 1 using 1:2:3 title "Data points"\
+,"Out.txt" index 3 using 1:2 with lines title "$a-\lambda t$"
+

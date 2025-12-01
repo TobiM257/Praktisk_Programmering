@@ -1,0 +1,4 @@
+The first integration gives 72 1.77269010023488
+The first integration gives 4 1
+The first integration gives 24 0.0499569806965499
+The first integration gives 104 0.88621864482796

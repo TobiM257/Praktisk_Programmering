@@ -1,0 +1,8 @@
+Trying to print a list of int
+1
+2
+3
+Printing a list of fruits
+Apple
+Orange
+Pear

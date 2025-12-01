@@ -1,0 +1,41 @@
+set terminal png
+set output "Quadratic.png"
+set multiplot
+set xlabel "x"
+set ylabel "y"
+set mtics 1
+set key below
+set grid
+
+set title "Constant"
+plot\ 
+	"data.txt" index 0 using 1:2 with points title "Tabulated values for 1"\
+	,"data.txt" index 1 using 1:2 with lines title "Quadratic interpolation"\
+	,"data.txt" index 1 using 1:4 with lines title "Integral"\
+	,"data.txt" index 1 using 1:3 with lines title "Derivative"
+
+set origin 10,0
+set title "Linear"
+plot\
+	"data.txt" index 0 using 1:3 with points title "Tabulated values for x"\
+	,"data.txt" index 2 using 1:2 with lines title "Quadratic interpolation"\
+	,"data.txt" index 2 using 1:4 with lines title "Integral"\
+	,"data.txt" index 2 using 1:3 with lines title "Derivative"
+
+set origin 0,-10
+set title "Quadratic"
+plot\
+	"data.txt" index 0 using 1:4 with points title "Tabulated for x*x"\
+	,"data.txt" index 3 using 1:2 with lines title "Quadratic interpolation"\
+	,"data.txt" index 3 using 1:4 with lines title "Integral"\
+	,"data.txt" index 3 using 1:3 with lines title "Derivative"
+
+
+set origin 10,-10
+set title "Cos"
+plot\
+	"data.txt" index 0 using 1:5 with points title "Tabulated for Cos(x)"\
+	,"data.txt" index 4 using 1:2 with lines title "Quadratic interpolation"\
+	,"data.txt" index 4 using 1:4 with lines title "Integral"\
+	,"data.txt" index 4 using 1:3 with lines title "Derivative"
+

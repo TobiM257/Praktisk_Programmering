@@ -1,0 +1,10 @@
+set terminal pdf
+set output "exp.pdf"
+set xlabel "x"
+set ylabel "exp(x)"
+set key below
+set grid
+plot\
+"out.exp.txt" index 0 using 1:2 with line title "Numerical"\
+,"out.exp.txt" index 1 using 1:2 with point title "tabulated values"\
+

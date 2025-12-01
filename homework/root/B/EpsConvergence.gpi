@@ -1,0 +1,9 @@
+set terminal png
+set output "EpsConvergence.png"
+set xlabel "Tolerance"
+set ylabel "Energy[au]"
+set key below
+set grid
+plot[][-0.5001:-0.4996]\
+"eps_Convergence.txt" index 0 using 1:2 with point pointtype 1 title "$E_0$ numerical"\
+,-0.4998 with lines title "$E_0$ analytical"

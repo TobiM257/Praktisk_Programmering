@@ -1,0 +1,9 @@
+set terminal png
+set output "Interpolation.png"
+set xlabel "x"
+set ylabel "y"
+set key below
+set grid
+plot\
+"Table.txt" index 0 using 1:2 with point pointtype 42 color blue title "Points"\
+,"Table.txt" index 1 using 1:2 with line color red title "Interpolation from neural-network"\

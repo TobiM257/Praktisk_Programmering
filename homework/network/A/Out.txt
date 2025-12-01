@@ -1,0 +1,5 @@
+Testing our artificial neural networks 
+There is 6 hidden neurals
+Their goal is to interpolate f2(x)=Cos(5*x-1)*Exp(-x*x)
+We are using a gaussian wavelet as the activation function for the neurals 
+Number of steps taken to find the minimal of Costfunction in neural network is 99999

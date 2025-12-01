@@ -1,0 +1,1 @@
+The solution to oscillator with friction can be seeing in ODE.png 

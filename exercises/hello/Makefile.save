@@ -1,0 +1,9 @@
+out.txt : hello.exe
+	mono hello.exe > out.txt
+
+hello.exe : ello.cs
+	$(MCS) hello.cs -target:exe -out:hello.exe
+
+clean:
+	rm -f out.txt hello.exe
+

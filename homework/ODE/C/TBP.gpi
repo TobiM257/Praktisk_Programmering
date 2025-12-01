@@ -1,0 +1,10 @@
+set terminal png
+set output "TBP.png"
+set xlabel "x"
+set ylabel "y"
+set key below
+set grid
+plot\
+"solution.txt" index 0 using 2:3 with line linetype 2 color yellow title "Planet 1"\
+,"solution.txt" index 0 using 4:5 with line linetype 2 color red title "Planet 2"\
+,"solution.txt" index 0 using 6:7 with line linetype 3 color blue title "Planet 3"\

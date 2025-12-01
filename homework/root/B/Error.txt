@@ -1,0 +1,18 @@
+Error searching 
+ J matrix 
+
+Unhandled Exception:
+System.NullReferenceException: Object reference not set to an instance of an object
+  at ode45.driver (System.Func`3[T1,T2,TResult] f, System.Double a, vector ya, System.Double b, genlist`1[T] xslist, genlist`1[T] yslist, System.Double h, System.Double acc, System.Double eps) [0x000cf] in <a9ad48574cbf45269d2c874bb317524e>:0 
+  at main.Fe (System.Double e, System.Double r, System.Double rmin) [0x00047] in <12fefe5acf3c46e9984d053049bfded8>:0 
+  at main+<rootE>c__AnonStorey1.<>m__0 (vector v) [0x00008] in <12fefe5acf3c46e9984d053049bfded8>:0 
+  at rs.newton (System.Func`2[T,TResult] f, vector x0, System.Double eps) [0x00047] in <e8a5be701a63402dbd2617fabb7ff837>:0 
+  at main.rootE (System.Double rmin, System.Double rmax) [0x00030] in <12fefe5acf3c46e9984d053049bfded8>:0 
+  at main.Main () [0x00000] in <12fefe5acf3c46e9984d053049bfded8>:0 
+[ERROR] FATAL UNHANDLED EXCEPTION: System.NullReferenceException: Object reference not set to an instance of an object
+  at ode45.driver (System.Func`3[T1,T2,TResult] f, System.Double a, vector ya, System.Double b, genlist`1[T] xslist, genlist`1[T] yslist, System.Double h, System.Double acc, System.Double eps) [0x000cf] in <a9ad48574cbf45269d2c874bb317524e>:0 
+  at main.Fe (System.Double e, System.Double r, System.Double rmin) [0x00047] in <12fefe5acf3c46e9984d053049bfded8>:0 
+  at main+<rootE>c__AnonStorey1.<>m__0 (vector v) [0x00008] in <12fefe5acf3c46e9984d053049bfded8>:0 
+  at rs.newton (System.Func`2[T,TResult] f, vector x0, System.Double eps) [0x00047] in <e8a5be701a63402dbd2617fabb7ff837>:0 
+  at main.rootE (System.Double rmin, System.Double rmax) [0x00030] in <12fefe5acf3c46e9984d053049bfded8>:0 
+  at main.Main () [0x00000] in <12fefe5acf3c46e9984d053049bfded8>:0 

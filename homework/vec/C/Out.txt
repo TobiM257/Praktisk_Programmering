@@ -1,0 +1,6 @@
+Print our 3 vectors
+i=0 0 0
+j=1 2 3
+k=2 4 8
+approx of j and i = False
+approx of j and j = True

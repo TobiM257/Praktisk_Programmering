@@ -1,0 +1,9 @@
+set terminal png
+set output "Convergence_Rmax.png"
+set xlabel "Rmax"
+set ylabel "Energy[au]"
+set key top right
+set grid
+plot[4:21][-0.51:-0.48]\
+"R_Convergence.txt" index 0 using 1:2 with point pointtype 1 title "$E_0$ numerical"\
+,-0.4998 with lines title "$E_0$ analyctical"

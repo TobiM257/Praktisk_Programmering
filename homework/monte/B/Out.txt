@@ -1,0 +1,9 @@
+Testing the new integrator routine
+The integral of xy from (0,0) to (2,2) is 4.01772493712887; The error is giving as 0.0157979799247844
+The result is 4
+The integral of 1.0/(1-Cos(x[0])*Cos(x[1])*Cos(x[2]) from (0,0,0) to (Pi,Pi,Pi) is 1.3914696223889; The error is giving as 0.00834657105149292
+The result is 1.39320
+-------------------------------------------------------
+Now testing with Quasi-Random sequence
+The integral of 1.0/(1-Cos(x[0])*Cos(x[1])*Cos(x[2]) from (0,0,0) to (Pi,Pi,Pi) is 1.39064338496955; The error is giving as 0.00471281957891589
+The result is 1.39320

@@ -1,0 +1,9 @@
+set terminal png
+set output "RminConvergence.png"
+set xlabel "Rmin[au]"
+set ylabel "Energy[au]"
+set key below
+set grid
+plot[0:1.2][-0.9:-0.05]\
+"rmin_Convergence.txt" index 0 using 1:2 with point pointtype 1 title "$E_0$ numerical"\
+,-0.4998 with lines title "$E_0$ analytical"

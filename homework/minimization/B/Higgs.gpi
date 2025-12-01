@@ -1,0 +1,9 @@
+set terminal png
+set output "Higgs.png"
+set xlabel "Higgs[GeV]"
+set ylabel "Cross section[arb. units.]"
+set key below
+set grid
+plot\
+"input.txt" with yerrorbar index 0 using 1:2:3 title "Data points"\
+,"fit.txt" index 0 using 1:2 with line color blue title "Breitwigner fit"\

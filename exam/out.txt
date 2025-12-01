@@ -1,0 +1,23 @@
+----------------Testing----------------
+The first integration gives with f(x)=sqrt(x) from 0 to 1 gives 0.667+0i and needed 16 calls
+The real result is 2/3 
+The second integration gives with f(x)=sqrt(x) from -i to i gives 0+0.943i and needed 48 calls
+The real result is 0.94i
+--------------------------------
+Now trying with Clenshaw Curtis variable transformation for a complex function
+The 2nd integration gives with f(x)=sqrt(x) from -i to i gives with transformation gives 0+0.943i and needed 112 calls
+The 1st integration gives with f(x)=sqrt(x) from 0 to 1 gives with transformation gives 0.667+0i and needed 140 calls
+A new integration where we take the function 1/(2*sqrt(x)) with new limits to be 1+2i to 10+20i
+This integration gives 2.75+1.7i with 24 calls 
+The real result is 2.75+1.70i 
+Trying with Clenshaw-Curtis transformation on the function
+The result is 2.75+1.7i and needed 60 calls 
+------------------------------------------------
+The integration of f(x)=1/(1+a*cos(x)) where |a|<1 is 5.62+2.22e-16i and needed 64 calls
+The solution can also be found by using contour integral see example 11.8.1 on page 523 in Mathematical methods for physicists by Arfken,Weber, and Harris
+The result according to the book is 5.62+6.88e-17i and is this the same as our quadrature? Is the norm of 5.62+6.88e-17i - 5.62+2.22e-16i smaller than 1e-09? True
+--------------------------------
+I will now try to implent bessel functions
+I will use equation 14.17 in Mathematical methods for physicists by Arkfen, Weber, Harris. Here I will make a integral over a unit circle
+The Bessel functions up to the 4th order can be found in Bessel_functions.png 
+The 1st order bessel function at x=1 has a value of: Real part=0.440051387824173 imaginary part=-3.53394964607057E-17

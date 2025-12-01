@@ -1,0 +1,11 @@
+set terminal png
+set output "Radial_Wavefunctions.png"
+set xlabel "r [au]"
+set ylabel ""
+set key bottom right
+set grid
+plot\
+"Radial.txt" index 0 using 2:3 with line linetype 2 title "$R_1$ numerical"\
+,"Radial.txt" index 0 using 2:4 with line title "$R_1$ analytical"\
+,"Radial.txt" index 0 using 2:5 with line linetype 2 title "$R_2$ numerical"\
+,"Radial.txt" index 0 using 2:6 with line title "$R_2$ analytical"\

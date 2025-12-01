@@ -1,0 +1,10 @@
+Testing our artificial neural networks 
+There is 6 hidden neurals
+Their goal is to interpolate f2(x)=Cos(5*x-1)*Exp(-x*x)
+We are using a gaussian wavelet as the activation function for the neurals 
+We are now also trying to find the antideriative and the deriative
+Number of steps taken to find the minimal of Costfunction in neural network is 873
+The integral of Cos(5*x-1)*Exp(-x*x) is -0.0744823198946136 according to our quadrature routine
+The value of the antiderivativ on the Interpolation figur is -0.0842455812092817
+This gives a difference as 0.00976326131466809
+A better result can be obtained by improving the accuracy of the minimization by the cost of computing time 
